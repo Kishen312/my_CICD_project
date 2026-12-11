@@ -9,7 +9,7 @@ class TestGreeting(unittest.TestCase):
         result = get_greeting("Kishen")
         self.assertEqual(
             result,
-            "Hello, Kishen! Welcome to Azure CI/CD."
+            "Hello, Kishen! Welcome to Python CI/CD."
         )
 
     def test_greeting_with_different_name(self):
